@@ -18,8 +18,8 @@ A real-time stock and cryptocurrency price tracker using ESP32 and a 4.2" Wavesh
 
 ## Hardware Requirements
 
-- **ESP32 Development Board** - HiLetgo ESP-WROOM-32 or similar (~$10)
-- **Waveshare 4.2" e-Paper Module (B) Rev 2.2** (~$25)
+- **ESP32 Development Board** - HiLetgo ESP-WROOM-32 or similar (~$12)
+- **Waveshare 4.2" e-Paper Module (B) Rev 2.2** (~$37) 
   - ⚠️ **Important**: Must be Rev 2.2 (uses GxEPD2_420_GDEY042T81 driver)
   - Rev 2.1 uses a different driver and won't work with this code
 - **3D Printed Case** (optional) - [Nightscout case from Printables](https://www.printables.com/model/1080934)
